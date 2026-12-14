@@ -1,0 +1,30 @@
+name: Build & Audit
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  macos-build:
+    name: Build, Smoke Test & Privacy Audit
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Universal App & Package Release
+        run: zsh ./Scripts/package_release.sh
+
+      - name: Run Headless Smoke Test
+        run: "./dist/Gemini Usage.app/Contents/MacOS/GeminiUsage" --smoke-test
+
+      - name: Upload Release Archive Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GeminiUsage-macos
+          path: |
+            dist/GeminiUsage-v*.zip
+            dist/GeminiUsage-v*.zip.sha256

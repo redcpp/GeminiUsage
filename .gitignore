@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Build & distribution outputs
+.build/
+dist/
+DerivedData/
+ModuleCache/
+
+# SwiftPM / Xcode user state
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+Package.resolved
+
+# Temporary files
+*.swp
+*~
