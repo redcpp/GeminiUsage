@@ -409,6 +409,7 @@ public enum ProfileScopeFilter: String, Codable, CaseIterable, Identifiable, Sen
 }
 
 public enum MenuBarLabelPreset: String, Codable, CaseIterable, Identifiable, Sendable {
+    case agyUpper = "AGY"
     case agyLower = "agy"
     case capitalA = "A"
     case lowerA = "a"
@@ -419,6 +420,7 @@ public enum MenuBarLabelPreset: String, Codable, CaseIterable, Identifiable, Sen
 
     public var menuTitle: String {
         switch self {
+        case .agyUpper: return "AGY (Antigravity)"
         case .agyLower: return "agy (Antigravity CLI)"
         case .capitalA: return "A (Antigravity)"
         case .lowerA: return "a (Minimal)"
@@ -429,6 +431,7 @@ public enum MenuBarLabelPreset: String, Codable, CaseIterable, Identifiable, Sen
 
     public func resolvedText(for bucket: QuotaBucket?) -> String {
         switch self {
+        case .agyUpper: return "AGY"
         case .agyLower: return "agy"
         case .capitalA: return "A"
         case .lowerA: return "a"
@@ -452,7 +455,7 @@ public struct AppPreferences: Codable, Equatable, Sendable {
     public init(
         menuBarMetric: MenuBarMetricChoice = .weekly,
         menuBarStyle: MenuBarVisualStyle = .batteryWithLabel,
-        menuBarLabel: MenuBarLabelPreset = .capitalA,
+        menuBarLabel: MenuBarLabelPreset = .agyUpper,
         percentageMode: PercentageDisplayMode = .used,
         showThirdPartyPool: Bool = false,
         showLocalTelemetry: Bool = true,
@@ -487,7 +490,7 @@ public struct AppPreferences: Codable, Equatable, Sendable {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         self.menuBarMetric = try container.decodeIfPresent(MenuBarMetricChoice.self, forKey: .menuBarMetric) ?? .weekly
         self.menuBarStyle = try container.decodeIfPresent(MenuBarVisualStyle.self, forKey: .menuBarStyle) ?? .batteryWithLabel
-        self.menuBarLabel = try container.decodeIfPresent(MenuBarLabelPreset.self, forKey: .menuBarLabel) ?? .capitalA
+        self.menuBarLabel = try container.decodeIfPresent(MenuBarLabelPreset.self, forKey: .menuBarLabel) ?? .agyUpper
         self.percentageMode = try container.decodeIfPresent(PercentageDisplayMode.self, forKey: .percentageMode) ?? .used
         self.showThirdPartyPool = try container.decodeIfPresent(Bool.self, forKey: .showThirdPartyPool) ?? false
         self.showLocalTelemetry = try container.decodeIfPresent(Bool.self, forKey: .showLocalTelemetry) ?? true
