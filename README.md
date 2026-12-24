@@ -22,7 +22,7 @@
 
 ## Highlights
 
-- **Glanceable Menu Bar Gauge + Sweet-Spot Marker:** Displays a Retina battery progress gauge above a clean Regular-weight identifier (`A`, `a`, `agy`, `Gem`, or `Week / 5h`) with a high-contrast vertical **sweet-spot pacing bar** showing exactly how much quota corresponds to elapsed time in the active window—no click needed.
+- **Glanceable Menu Bar Gauge + Sweet-Spot Marker:** Displays a Retina battery progress gauge above a clean Regular-weight identifier (`AGY`, `agy`, `A`, `a`, `Gem`, or `Week / 5h`) with a high-contrast vertical **sweet-spot pacing bar** showing exactly how much quota corresponds to elapsed time in the active window—no click needed.
 - **Multiple Menu Bar Styles:** Switch in one click between **Battery + Label**, **Battery + Percentage**, **Ring Gauge + Percentage**, **Compact Text**, or **Dual (`5h + Week`)** side-by-side gauges.
 - **Unified Desktop + `agy` CLI Quota:** Tracks your real account quota across both **Antigravity Desktop / IDE** and **`agy` CLI** terminal workflows, with dynamic health colors (Emerald `<60%`, Amber `60–84%`, Coral Red `≥85%` or over-pace) and exact reset countdowns.
 - **Local Read-Only Model & Daily Telemetry:** Aggregates 5-hour and 7-day turns and active tokens across **Carbon**, **Neon**, and **Hydrogen** model families with a proportional multi-segment bar, Desktop vs. CLI turn split, and a 7-day spark chart.
@@ -46,7 +46,7 @@ Unlike third-party tools that extract internal OAuth tokens from the macOS Keych
 
 ### Option 1 — Download Prebuilt Release
 
-1. Download `GeminiUsage-v1.0.0-macos-universal.zip` from [**Releases**](https://github.com/redcpp/GeminiUsage/releases/latest).
+1. Download `GeminiUsage-v1.0.1-macos-universal.zip` from [**Releases**](https://github.com/redcpp/GeminiUsage/releases/latest).
 2. Unzip and move **`Gemini Usage.app`** to `/Applications`.
 3. If macOS Gatekeeper prompts on first open (ad-hoc signed open-source build), remove quarantine once and launch:
    ```zsh
@@ -105,7 +105,7 @@ GeminiUsage/
 ## Configuration & Shortcuts
 
 - **Click the status bar icon:** Opens the dark vibrant HUD popover directly beneath the menu bar.
-- **Click `Gemini Usage ⌄`:** Quick menu to switch the tracked menu bar metric (`Weekly`, `Session 5h`, `Auto Highest %`, or `Dual 5h + Week`), change the sub-label (`A`, `a`, `agy`, `Gem`, `Week / 5h`), or toggle `% Used` vs. `% Left`.
+- **Click `Gemini Usage ⌄`:** Quick menu to switch the tracked menu bar metric (`Weekly`, `Session 5h`, `Auto Highest %`, or `Dual 5h + Week`), change the sub-label (`AGY`, `agy`, `A`, `a`, `Gem`, `Week / 5h`), or toggle `% Used` vs. `% Left`.
 - **Right-click the status bar icon:** Context menu for instant refresh (`⌘R`), Keep Mac Awake, or Quit (`⌘Q`).
 - **Custom `agy` path:** If `agy` is installed outside standard `PATH` locations, open **Preferences (`⚙`) → `Locate…`** to pick the binary in Finder.
 

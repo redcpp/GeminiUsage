@@ -4,6 +4,15 @@ All notable changes to **Gemini Usage** are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-24
+
+### Changed
+- Changed the default menu bar sub-label from `A` to `AGY` (Antigravity), while keeping `agy`, `A`, `a`, `Gem`, and `Week / 5h` selectable.
+- Updated README menu bar preview asset to showcase the new `AGY` default label.
+
+### Fixed
+- Added an explicit initializer to `HeaderIconButton` in `PopoverContentView.swift` for Swift 6.3+ source compatibility.
+
 ## [1.0.0] - 2026-12-13
 
 ### Added

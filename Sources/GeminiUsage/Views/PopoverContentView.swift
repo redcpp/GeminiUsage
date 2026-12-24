@@ -338,6 +338,22 @@ private struct HeaderIconButton: View {
 
     private var isHovered = State<Bool>(initialValue: false)
 
+    init(
+        systemName: String,
+        isActive: Bool,
+        activeColor: Color = .white,
+        isSpinning: Bool = false,
+        tooltip: String,
+        action: @escaping () -> Void
+    ) {
+        self.systemName = systemName
+        self.isActive = isActive
+        self.activeColor = activeColor
+        self.isSpinning = isSpinning
+        self.tooltip = tooltip
+        self.action = action
+    }
+
     var body: some View {
         Button(action: action) {
             Image(systemName: systemName)
