@@ -4,6 +4,12 @@ All notable changes to **Gemini Usage** are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-24
+
+### Changed
+- Changed the default menu bar sub-label to lowercase `agy` for better visual balance under the menu bar gauge (keeping `AGY`, `A`, `a`, `Gem`, and `Week / 5h` selectable).
+- Updated README menu bar preview asset to showcase the `agy` default label.
+
 ## [1.0.1] - 2026-12-24
 
 ### Changed
